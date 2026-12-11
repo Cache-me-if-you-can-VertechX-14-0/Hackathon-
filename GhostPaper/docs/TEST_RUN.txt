@@ -1,0 +1,45 @@
+test_01_bank_constraints (test_system.GhostTests.test_01_bank_constraints) ... ok
+test_02_paper_constraints (test_system.GhostTests.test_02_paper_constraints) ... ok
+test_03_unapproved_bank_refused (test_system.GhostTests.test_03_unapproved_bank_refused) ... ok
+test_04_infeasible_fairness_fails_closed (test_system.GhostTests.test_04_infeasible_fairness_fails_closed) ... ok
+test_05_threshold_all_ten_subsets (test_system.GhostTests.test_05_threshold_all_ten_subsets) ... ok
+test_06_early_release_refused (test_system.GhostTests.test_06_early_release_refused) ... ok
+test_07_packet_tamper_and_scope (test_system.GhostTests.test_07_packet_tamper_and_scope) ... ok
+test_08_wrong_centre_secret (test_system.GhostTests.test_08_wrong_centre_secret) ... ok
+test_09_offline_roundtrip_and_marking (test_system.GhostTests.test_09_offline_roundtrip_and_marking) ... ok
+test_10_manifest_tamper_detected (test_system.GhostTests.test_10_manifest_tamper_detected) ... ok
+test_11_audit_tamper_detected (test_system.GhostTests.test_11_audit_tamper_detected) ... ok
+test_12_leak_clean_single_source (test_system.GhostTests.test_12_leak_clean_single_source) ... ok
+test_13_leak_mixed_edited_decoys (test_system.GhostTests.test_13_leak_mixed_edited_decoys) ... ok
+test_14_http_auth_csrf_and_role_isolation (test_system.GhostTests.test_14_http_auth_csrf_and_role_isolation) ... ok
+test_15_setter_only_sees_own_items (test_system.GhostTests.test_15_setter_only_sees_own_items) ... ok
+test_16_review_state_freezes (test_system.GhostTests.test_16_review_state_freezes) ... ok
+test_17_main_seating_diagonals_differ (test_system.GhostTests.test_17_main_seating_diagonals_differ) ... ok
+test_18_two_approvals_cannot_release (test_system.GhostTests.test_18_two_approvals_cannot_release) ... ok
+test_19_tampered_offline_bundle_refused (test_system.GhostTests.test_19_tampered_offline_bundle_refused) ... ok
+test_20_signed_checkpoint (test_system.GhostTests.test_20_signed_checkpoint) ... ok
+test_21_dashboard_http (test_system.GhostTests.test_21_dashboard_http) ... ok
+test_22_malformed_json_returns_client_error (test_system.GhostTests.test_22_malformed_json_returns_client_error) ... ok
+test_23_login_rotation_invalidates_previous_session (test_system.GhostTests.test_23_login_rotation_invalidates_previous_session) ... ok
+test_24_database_context_closes_connection (test_system.GhostTests.test_24_database_context_closes_connection) ... ok
+test_25_real_bank_schema_rejects_numeric_ids (test_system.GhostTests.test_25_real_bank_schema_rejects_numeric_ids) ... ok
+test_26_review_boolean_and_leak_text_validation (test_system.GhostTests.test_26_review_boolean_and_leak_text_validation) ... ok
+test_27_candidate_logout_locked_until_timer_ends (test_system.GhostTests.test_27_candidate_logout_locked_until_timer_ends) ... ok
+test_01_every_transfer_gets_a_different_key (test_transit.TransitTests.test_01_every_transfer_gets_a_different_key) ... ok
+test_02_happy_path_with_relay_hops_and_receipt_roundtrip (test_transit.TransitTests.test_02_happy_path_with_relay_hops_and_receipt_roundtrip) ... ok
+test_03_wrong_code_locks_down_and_blocks_everything (test_transit.TransitTests.test_03_wrong_code_locks_down_and_blocks_everything) ... ok
+test_04_payload_tamper_backtracks_to_header (test_transit.TransitTests.test_04_payload_tamper_backtracks_to_header) ... ok
+test_05_rogue_relay_identified_by_hop_number (test_transit.TransitTests.test_05_rogue_relay_identified_by_hop_number) ... ok
+test_06_edited_hop_breaks_chain_at_that_hop (test_transit.TransitTests.test_06_edited_hop_breaks_chain_at_that_hop) ... ok
+test_07_removed_hop_detected (test_transit.TransitTests.test_07_removed_hop_detected) ... ok
+test_08_reroute_and_replay_refused (test_transit.TransitTests.test_08_reroute_and_replay_refused) ... ok
+test_09_expired_key_refused (test_transit.TransitTests.test_09_expired_key_refused) ... ok
+test_10_pinned_authority_key_mismatch_refused (test_transit.TransitTests.test_10_pinned_authority_key_mismatch_refused) ... ok
+test_11_forged_incident_report_refused (test_transit.TransitTests.test_11_forged_incident_report_refused) ... ok
+test_12_http_breach_returns_423_and_blocks_actions (test_transit.TransitTests.test_12_http_breach_returns_423_and_blocks_actions) ... ok
+test_13_candidate_cannot_start_new_session_during_lockdown (test_transit.TransitTests.test_13_candidate_cannot_start_new_session_during_lockdown) ... ok
+
+----------------------------------------------------------------------
+Ran 40 tests in 75.703s
+
+OK

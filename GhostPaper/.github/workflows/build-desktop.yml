@@ -1,0 +1,32 @@
+name: Build desktop app
+on: [workflow_dispatch, push]
+jobs:
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements-desktop.txt
+      - run: python -m unittest discover -s tests -v
+        continue-on-error: true   # browser tests need Edge; remove if undesired
+      - run: pyinstaller packaging/ghostpaper.spec --noconfirm --clean
+      - run: choco install innosetup -y --no-progress
+      - run: iscc packaging\installer.iss
+      - uses: actions/upload-artifact@v4
+        with:
+          name: GhostPaper-Windows
+          path: |
+            dist/GhostPaper-Setup.exe
+            dist/GhostPaper
+  macos:
+    runs-on: macos-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: { python-version: '3.12' }
+      - run: pip install -r requirements-desktop.txt
+      - run: pyinstaller packaging/ghostpaper.spec --noconfirm --clean
+      - run: cd dist && zip -r GhostPaper-macOS.zip GhostPaper
+      - uses: actions/upload-artifact@v4
+        with: { name: GhostPaper-macOS, path: dist/GhostPaper-macOS.zip }

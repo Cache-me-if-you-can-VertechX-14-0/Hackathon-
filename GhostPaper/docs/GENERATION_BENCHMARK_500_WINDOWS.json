@@ -1,0 +1,23 @@
+{
+  "synthetic": true,
+  "centres": 500,
+  "papers": 3500,
+  "questions_per_paper": 90,
+  "seconds": 1.248,
+  "max_target_deviation": 0.009592015012962918,
+  "global_expected_score_ranges": {
+    "-1": 0.0144245759608701,
+    "0": 0.018099456130407532,
+    "1": 0.01468728170742395
+  },
+  "checks": [
+    "unique question IDs per paper",
+    "9 per topic",
+    "30 per level",
+    "maximum 6 per setter",
+    "7 disjoint papers within each centre",
+    "all paper sets distinct",
+    "all expected scores within 0.25 of common target"
+  ],
+  "limitation": "Paper-generation benchmark only. Not a 500-centre application load test, psychometric validation or security audit."
+}

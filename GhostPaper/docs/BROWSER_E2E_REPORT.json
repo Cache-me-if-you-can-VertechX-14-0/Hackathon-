@@ -1,0 +1,29 @@
+{
+  "checks": [
+    "Sign-in renders on desktop and 390px mobile without horizontal overflow",
+    "Theme persists across reload",
+    "Admin sign-in and dashboard render",
+    "Zero-approval release fails visibly",
+    "Three independent trustee logins approve main and marking scopes",
+    "Main release packet appears in correct card; responsive admin layout",
+    "Admin issues an encrypted bundle with a fresh one-time code shown separately from the file",
+    "Rogue relay is backtracked to the last trusted node and the system locks down (release blocked)",
+    "Three trustee certifications clear the lockdown",
+    "Revoked key visible in ledger; fresh key issued after clearance",
+    "Wrong one-time code is refused with a strike count and does not lock the system",
+    "Correct code imports sealed answers; receipt marks the outbound bundle acknowledged",
+    "Centre unlock result appears in correct card",
+    "Candidate lands directly in a locked full-screen exam: no sign-out, nav, theme or stats; logout API refused (403); Seal hidden before question 90",
+    "After a reload the exam is only usable in full screen (overlay otherwise)",
+    "Candidate saves shuffled options, persists after reload, mobile exam fits",
+    "Seal & submit only on question 90; sealed screen stays locked with the timer running",
+    "Candidate can submit saved session after deadline without reopening questions",
+    "Submission, demo end, key release and marking produce expected 2/90",
+    "Results download is valid JSON",
+    "Three trustee correction signatures automatically re-mark to 1/90",
+    "Browser leak investigation attributes a clean 20-question fragment",
+    "No uncaught JavaScript page errors during exercised flow"
+  ],
+  "errors": [],
+  "passed": true
+}

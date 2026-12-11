@@ -1,0 +1,4 @@
+# Maintained installation targets. See docs/TEST_ENVIRONMENT.md for tested versions.
+Flask>=3.1.2,<4
+cryptography>=46.0,<47
+pypdf>=6.2,<7

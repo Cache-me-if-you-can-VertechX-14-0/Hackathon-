@@ -1,0 +1,12 @@
+.venv/
+runtime*/
+offline*/
+__pycache__/
+*.pyc
+DEMO_CREDENTIALS.csv
+DEMO_AUTHORITY_PRIVATE.json
+*.sqlite3
+
+.venv-build/
+build/
+dist/
